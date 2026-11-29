@@ -1,22 +1,23 @@
-function shadowking(options){
-    let images = document.querySelectorAll('.shadowking');
+'use strict';
 
-    if(options.shadow_type === 'hard')
-    options.shadow_type = '0px'
-    else
-    options.shadow_type = '15px'
+const DEFAULTS = { shadow_type: 'soft', padding: false, margin: false };
 
+/**
+ * Adds a tasteful box-shadow to every element with the `.shadowking` class.
+ * @param {{shadow_type?: 'hard'|'soft', padding?: boolean, margin?: boolean}} [options]
+ */
+function shadowking(options = {}) {
+  if (typeof document === 'undefined') return;
 
-    images.forEach(image => {
-        image.style.boxShadow = `10px 10px ${options.shadow_type} 1px rgba(0,0,0,0.12)`;
-        if(options.padding){
-            image.style.padding = '1em';
-        }
+  const opts = { ...DEFAULTS, ...options };
+  const blur = opts.shadow_type === 'hard' ? '0px' : '15px';
 
-        if(options.margin){
-            image.style.margin = '1em';
-        }
-    })
+  document.querySelectorAll('.shadowking').forEach((el) => {
+    el.style.boxShadow = `10px 10px ${blur} 1px rgba(0,0,0,0.12)`;
+    if (opts.padding) el.style.padding = '1em';
+    if (opts.margin) el.style.margin = '1em';
+  });
 }
 
-module.exports.shadowking = shadowking;
+module.exports = { shadowking };
+module.exports.default = shadowking;
