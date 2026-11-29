@@ -1,0 +1,21 @@
+{
+  "name": "shadowking",
+  "version": "1.1.0",
+  "description": "Add awesome box-shadows to images and elements in one line, for the non-designer",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Winplaybox/shadowking.git"
+  },
+  "keywords": ["shadow", "box-shadow", "css", "shadows", "image", "ui", "design", "drop-shadow", "dom"],
+  "author": "winplaybox",
+  "license": "ISC",
+  "bugs": { "url": "https://github.com/Winplaybox/shadowking/issues" },
+  "homepage": "https://github.com/Winplaybox/shadowking#readme",
+  "publishConfig": { "access": "public" }
+}
