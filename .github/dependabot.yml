@@ -10,13 +10,6 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "@babel/core"
         update-types: ["version-update:semver-major"]
-  - package-ecosystem: gradle
-    directory: /android
-    schedule:
-      interval: weekly
-    ignore:
-      - dependency-name: gradle
-        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
