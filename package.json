@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Winplaybox/shadowking.git"
+    "url": "git+https://github.com/winplaybox-npm/shadowking.git"
   },
   "keywords": ["shadow", "box-shadow", "css", "shadows", "image", "ui", "design", "drop-shadow", "dom"],
   "author": "winplaybox",
   "license": "ISC",
-  "bugs": { "url": "https://github.com/Winplaybox/shadowking/issues" },
-  "homepage": "https://github.com/Winplaybox/shadowking#readme",
+  "bugs": { "url": "https://github.com/winplaybox-npm/shadowking/issues" },
+  "homepage": "https://github.com/winplaybox-npm/shadowking#readme",
   "publishConfig": { "access": "public" }
 }
